@@ -19,4 +19,4 @@ Entry for the make.fun bounty [tiny-checkers-01-run-20261201](https://make.fun/b
 
 ## Local practice
 
-Measured against the kit's practice trials (house ladder, BayesElo). See the build notes for the trial log. Honest assessment: practice Elo lands around 1,150–1,250, below the 1,520 top-10 cutoff — the NNUE + endgame-tablebase leaders are out of reach in one session, but the engine clears the checkers-lite baseline by a wide margin.
+Measured against the kit's practice trials (house ladder, BayesElo): trial-0 Elo 958 (10W/6D/8L), trial-1 Elo 805 (5W/10D/9L), mean ~880. Honest assessment: below the 1,520 top-10 cutoff and the 1,460 final cut, and below the board median (1,060) — no prize expected. The mean sits near the top of checkers-lite baseline's locally measured range (514–922), so beating the baseline is not established either. The NNUE + endgame-tablebase leaders are out of reach in one session; the gap is the eval (no mobility, no runaway-man bonus, no tapered PSTs — they did not fit in 4 KB alongside the search).

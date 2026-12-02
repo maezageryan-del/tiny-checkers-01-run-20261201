@@ -1,6 +1,7 @@
 import json as j,os,urllib.request as u
 E=os.environ["MAKEFUN_ENV_URL"]
-N=V=10000
+N=6000
+V=10000
 I=10**9
 M=0xFFFFFFFF
 F="abcdefgh"
@@ -14,15 +15,8 @@ for q in range(32):
     X,Y=x+d,y+e
     b.append(((X*4+(Y>>1)) if 0<=X<8 and 0<=Y<8 else -1,x*4+(y>>1)))
  J.append(tuple(b))
-A=[0,0,2,4,7,11,16,0]
-MG=[];KG=[]
-for q in range(32):
- r,k=q>>2,q&3;f=2*k+(r&1);m=A[r]
- if 2<=r<=5 and 2<=f<=5:m+=3
- if f==0 or f==7:m-=1
- if r==0:m+=8 if f in(2,6)else 4 if f==4 else 0
- MG.append(m)
- c=min(f,7-f)+min(r,7-r);KG.append(3*c-6)
+MG=[ord(x)-48 for x in '/848000/155247736::7;>>:?@@@000/']
+KG=[ord(x)-48 for x in '*03-063-06936<9339<63960-360-30*']
 def pc(m,k,eg,kv,mr):
  c=0
  while m:
@@ -31,8 +25,8 @@ def pc(m,k,eg,kv,mr):
  return c
 def ev(b,w,k,s):
  eg=24-b.bit_count()-w.bit_count();kv=140+50*eg//24
- c=pc(b,k,eg,kv,0)-pc(w,k,eg,kv,1)
- return c if s==0 else -c
+ c=pc(b,k,eg,kv,0)-pc(w,k,eg,kv,1)+6*((b&15).bit_count()-(w>>28).bit_count())
+ return c+2 if s==0 else 2-c
 def jm(a,q,g,s,oc,th,t,ms):
  y=0
  for l,mid in J[q]:
